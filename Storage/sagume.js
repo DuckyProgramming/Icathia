@@ -263,7 +263,8 @@ this.packages.push(new graphicsPackage(
         this.components=this.standardModel(
             0,
             16.75,[{x:-3,y:-33.5,z:0},{x:3,y:-33.5,z:0}],[{x:-3.5,y:-59,z:0},{x:3.5,y:-59,z:0}],
-            [-48.25,-79.5,-73,-77,-77,-73,-73],[[11.5,34],[30,30]],{x:8,y:5,open:0,wide:39},[18,18,30,30]
+            [-48.25,-79.5,-73,-77,-77,-73,-73],[[11.5,33.5],[30,30]],{x:8,y:5,open:0,wide:39},[18,18,30,30]
+            //[-48.25,-79.5,-73,-77,-77,-73,-73],[[11.5,34],[30,30]],{x:8,y:5,open:0,wide:39},[18,18,30,30]
         )
         this.components.dress={
             display:{main:true,sleeve:[true,true]},
@@ -280,8 +281,11 @@ this.packages.push(new graphicsPackage(
         this.components.wing={display:true,fade:1}
         this.components.hair.braid={display:true,fade:1,color:colorBase.hair.braid,parts:[],level:[-80.5,-78]}
         for(let a=0,la=13;a<la;a++){
-            this.components.dress.parts.push({spin:[-180+a/la*360,-120+a/la*360,-150+a/la*360],y:[0,0,20]})
-            this.components.dress.parts.push({spin:[-153+a/la*360,-138+a/la*360,-150+a/la*360],y:[16,16,20]})
+            //this.components.dress.parts.push({spin:[-180+a/la*360,-120+a/la*360,-150+a/la*360],y:[0,0,20]})
+            //this.components.dress.parts.push({spin:[-153+a/la*360,-138+a/la*360,-150+a/la*360],y:[16,16,20]})
+            //this.components.dress.parts.push({spin:[-150+a/la*360,-141+a/la*360,-150+a/la*360],y:[16,16,20]})
+            this.components.dress.parts.push({spin:[-180+a/la*360,-123+a/la*360,-150+a/la*360],y:[0,0,20]})
+            this.components.dress.parts.push({spin:[-150+a/la*360,-141+a/la*360,-150+a/la*360],y:[16,15.5,20]})
         }
         for(let a=0,la=26;a<la;a++){
             let spin=180+a*10-la*5+5+(a<la/2?-1:1)
